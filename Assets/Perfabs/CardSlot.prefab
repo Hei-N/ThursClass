@@ -136,7 +136,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CardSlotUI
   button: {fileID: 2408463536221009371}
   cardText: {fileID: 6950658042534461152}
-  background: {fileID: 0}
+  background: {fileID: 7166506436038376878}
 --- !u!1 &2090106454794281468
 GameObject:
   m_ObjectHideFlags: 0

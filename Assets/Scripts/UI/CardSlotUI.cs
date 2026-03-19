@@ -50,6 +50,6 @@ public class CardSlotUI : MonoBehaviour
    {
        if (background != null)
            background.color = selected ? 
-           new Color(1f, 0.9f, 0.3f, 1f) : Color.red;
+           new Color(1f, 0.9f, 0.3f, 1f) : Color.white;
    }
 }
